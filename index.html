@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Elvis Hoang's portfolio of access analytics, relational database coursework, and systems troubleshooting projects.">
+  <meta name="description" content="Elvis Hoang's portfolio of network design, access analytics, and web development projects.">
   <meta name="theme-color" content="#080a0d">
   <title>Elvis Hoang | Information Systems Portfolio</title>
   <style>
@@ -51,6 +51,8 @@
     .project-context, .case p, .about p { color:var(--muted); }
     .case { margin:0 1.4rem; padding:1.1rem 0 1.35rem; border-top:1px solid var(--line); }
     .case p + p, .about p + p { margin-top:.7rem; }
+    .project-links { display:flex; flex-wrap:wrap; gap:.4rem 1rem; list-style:none; padding:0; margin:1rem 0 0; }
+    .project-links a { color:var(--accent); font-weight:700; }
     .about { display:grid; grid-template-columns:minmax(9rem,.65fr) 1.4fr 1fr; gap:2rem clamp(1.2rem,4vw,3rem); border-top:1px solid var(--line); }
     .portrait { display:block; width:100%; max-width:15rem; aspect-ratio:1; object-fit:cover; object-position:50% 18%; border-radius:.85rem; }
     .about h2 { margin-bottom:1rem; }
@@ -77,14 +79,14 @@
       <div>
         <p class="eyebrow">University of Oklahoma · MIS</p>
         <h1>Elvis Hoang</h1>
-        <p class="lead">I study Management Information Systems and work on projects that involve checking who has access, making sense of relational data, and troubleshooting connected systems.</p>
+        <p class="lead">I study Management Information Systems at the University of Oklahoma. My projects include designing office networks, reviewing user access, and building websites with a team.</p>
         <div class="actions"><a class="button" href="#work">Explore my projects</a><a href="https://github.com/hoanguy12">GitHub profile</a></div>
       </div>
       <aside class="feature" aria-labelledby="feature-title">
-        <p class="eyebrow">Featured project · Access analytics</p>
-        <h2 id="feature-title">Which permissions could be reduced?</h2>
-        <p>For the OG&E case competition, I used Python to review user access records, then turned my findings into charts and recommendations.</p>
-        <a href="#access-review" id="featured-link">Read the case study</a>
+        <p class="eyebrow">Featured project · Network design</p>
+        <h2 id="feature-title">Anita Writeoff Accounting network upgrade</h2>
+        <p>My team proposed a wired network upgrade with 105 Cat 6 drops and used Cisco Packet Tracer to test the design.</p>
+        <a href="#anita-writeoff-network" id="featured-link">Read the case study</a>
       </aside>
     </div>
   </header>
@@ -95,9 +97,32 @@
         <a class="button" href="Elvis_Hoang_Resume.pdf" download>Download résumé (PDF)</a>
       </div>
       <div class="projects">
-        <details id="access-review" open>
+        <details id="anita-writeoff-network" open>
+          <summary><span class="eyebrow">Cisco Packet Tracer · VLANs · DHCP</span><strong class="project-title">Anita Writeoff Accounting network upgrade</strong><span class="project-context">OU infrastructure and security team project, fall 2026</span></summary>
+          <div class="case">
+            <p><strong>Design.</strong> Team LOBE proposed replacing a legacy Cat 3 network with 105 Cat 6 drops for computers, VoIP phones, and printers across nine offices and shared spaces.</p>
+            <p><strong>My contribution.</strong> I helped design the wired upgrade and presented how VLANs, IP addressing, DHCP, switches, and patch panels fit together.</p>
+            <p><strong>Validation.</strong> We used Cisco Packet Tracer to verify DHCP, staff-to-printer connectivity, and isolation of the legacy Wi-Fi network.</p>
+            <ul class="project-links">
+              <li><a href="projects/anita-writeoff-network.html#documentation">Technical documentation (PDF)</a></li>
+              <li><a href="projects/anita-writeoff-network.html#topology">Logical network diagram (PNG)</a></li>
+            </ul>
+          </div>
+        </details>
+        <details id="access-review">
           <summary><span class="eyebrow">Python · pandas</span><strong class="project-title">OG&amp;E access analytics</strong><span class="project-context">Identity and access case competition, spring 2026</span></summary>
           <div class="case"><p><strong>Question.</strong> Where did redundant access paths and excessive permissions appear in the records?</p><p><strong>Approach.</strong> I reviewed user access records with Python and looked for redundant access and permissions that exceeded what was needed.</p><p><strong>Deliverable.</strong> I summarized the findings in charts and presented recommendations to address the risks.</p></div>
+        </details>
+        <details id="gl-dining">
+          <summary><span class="eyebrow">HTML · CSS · JavaScript</span><strong class="project-title">GL Dining website</strong><span class="project-context">The Library Bar &amp; Grill · OU client project, fall 2026</span></summary>
+          <div class="case">
+            <p><strong>Project.</strong> Our team built a responsive site for The Library Bar &amp; Grill in Norman, with food and drink menus, hours, directions, and specials.</p>
+            <p><strong>My contribution.</strong> I set up the GitHub repository, built the first working pages and mobile navigation from team wireframes, photographed the restaurant, and tested the site on phones and tablets.</p>
+            <ul class="project-links">
+              <li><a href="https://hoanguy12.github.io/gl-dining-website/">Live website</a></li>
+              <li><a href="https://github.com/hoanguy12/gl-dining-website">Source on GitHub</a></li>
+            </ul>
+          </div>
         </details>
         <details id="wazuh-lab">
           <summary><span class="eyebrow">Ubuntu · Docker Compose · Wazuh</span><strong class="project-title">Cybersecurity home lab</strong><span class="project-context">Monitoring setup and virtual machine troubleshooting</span></summary>
@@ -112,7 +137,7 @@
     <section class="wrap section about" id="about" aria-labelledby="about-title">
       <img class="portrait" src="elvis-hoang.jpeg" alt="Elvis Hoang" decoding="async">
       <div><h2 id="about-title">About me</h2><p>I’m pursuing a BBA in Management Information Systems at the University of Oklahoma and expect to graduate in December 2026. My coursework includes databases, infrastructure and security, e-commerce web design, and business strategy.</p><p>At Jjan Pocha I support daily restaurant operations, troubleshoot point-of-sale and timekeeping issues, and review sales and staffing data to help identify coverage needs.</p></div>
-      <div><h3>Tools and skills</h3><ul><li>Python and pandas for data review and discrepancy checks</li><li>SQL joins and enhanced entity-relationship diagrams</li><li>Windows and Linux troubleshooting, Docker Compose, and Wazuh</li></ul></div>
+      <div><h3>Tools and skills</h3><ul><li>Cisco Packet Tracer, VLANs, DHCP, and Ethernet</li><li>HTML, CSS, JavaScript, and GitHub Pages</li><li>Python and pandas for data review and discrepancy checks</li><li>SQL joins and enhanced entity-relationship diagrams</li><li>Windows and Linux troubleshooting, Docker Compose, and Wazuh</li></ul></div>
     </section>
   </main>
   <footer class="footer" id="contact"><div class="wrap"><h2>Connect with me</h2><div><a href="mailto:hoangelvis12@gmail.com">Email me</a><a href="https://www.linkedin.com/in/elvis-hoang/">LinkedIn</a><a href="https://github.com/hoanguy12">GitHub</a></div></div></footer>
